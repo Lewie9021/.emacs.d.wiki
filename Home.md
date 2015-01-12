@@ -1,0 +1,45 @@
+Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my configuration setup in Emacs:
+
+####Basic Shortcuts
+| Shortcut                                                  | Description         |
+| --------------------------------------------------------- | ------------------- |
+| <kbd>CTRL</kbd>-<kbd>w</kbd>                              | Cut Selection       |
+| <kbd>ALT</kbd>-<kbd>w</kbd>                               | Copy Selection      |
+| <kbd>CTRL</kbd>-<kbd>y</kbd>                              | Paste Clipboard     |
+| <kbd>CTRL</kbd>-<kbd>/</kbd>                              | Undo                |
+| <kbd>CTRL</kbd>-<kbd>?</kbd>                              | Redo (undo-tree)    |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>u</kbd>                 | Visualise Undo Tree |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>CTRL</kbd>-<kbd>s</kbd> | Save Buffer         |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>CTRL</kbd>-<kbd>w</kbd> | Save As Buffer      |
+
+####Navigation Shortcuts
+| Shortcut                                 | Description          |
+| ---------------------------------------- | -------------------- |
+| <kbd>CTRL</kbd>-<kbd>p</kbd>             | Previous Line        |
+| <kbd>CTRL</kbd>-<kbd>n</kbd>             | Next Line            |
+| <kbd>CTRL</kbd>-<kbd>f</kbd>             | Forward a Character  |
+| <kbd>ALT</kbd>-<kbd>f</kbd>              | Forward a Word       |
+| <kbd>CTRL</kbd>-<kbd>b</kbd>             | Backward a Character |
+| <kbd>ALT</kbd>-<kbd>b</kbd>              | Backward a Word      |
+| <kbd>CTRL</kbd>-<kbd>a</kbd>             | Start Of Line        |
+| <kbd>ALT</kbd>-<kbd>a</kbd>              | Start Of Sentence    |
+| <kbd>CTRL</kbd>-<kbd>e</kbd>             | End Of Line          |
+| <kbd>ALT</kbd>-<kbd>e</kbd>              | End Of Sentence      |
+| <kbd>ALT</kbd>-<kbd><</kbd>              | Start Of Buffer      |
+| <kbd>ALT</kbd>-<kbd>></kbd>              | End Of Buffer        |
+| <kbd>ALT</kbd>-<kbd>g</kbd> <kbd>g</kbd> | Go To Line           |
+| <kbd>CTRL</kbd>-<kbd>v</kbd>             | Scroll Down          |
+| <kbd>ALT</kbd>-<kbd>v</kbd>              | Scroll Up            |
+| <kbd>CTRL</kbd>-<kbd>s</kbd>             | Search Forward       |
+| <kbd>CTRL</kbd>-<kbd>r</kbd>             | Search Backward      |
+
+####View Management Shortcuts
+| Shortcut                                  | Description            |
+| ----------------------------------------- | ---------------------- |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>o</kbd> | Switch Window          |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>0</kbd> | Close Window           |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>1</kbd> | Close Other Windows    |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>2</kbd> | Create Window Below    |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>3</kbd> | Create Window To Right |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>←</kbd> | Previous Buffer        |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>→</kbd> | Next Buffer            |
