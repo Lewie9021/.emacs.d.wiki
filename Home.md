@@ -6,6 +6,7 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>CTRL</kbd>-<kbd>w</kbd>                              | Cut Selection       |
 | <kbd>ALT</kbd>-<kbd>w</kbd>                               | Copy Selection      |
 | <kbd>CTRL</kbd>-<kbd>y</kbd>                              | Paste Clipboard     |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>h</kbd>                 | Select All          |
 | <kbd>CTRL</kbd>-<kbd>/</kbd>                              | Undo                |
 | <kbd>CTRL</kbd>-<kbd>?</kbd>                              | Redo (undo-tree)    |
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>u</kbd>                 | Visualise Undo Tree |
