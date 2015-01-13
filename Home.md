@@ -46,9 +46,12 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>→</kbd> | Next Buffer            |
 
 ####Sub Version Shortcuts
-| Shortcut                                               | Description            |
-| ------------------------------------------------------ | ---------------------- |
-| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>v</kbd> <kbd>d</kbd> | Open VC Directory      |
-| <kbd>+</kbd>                                           | Update Marked          |
-| <kbd>m</kbd>                                           | Mark Under Cursor      |
-| <kbd>l</kbd>                                           | Show Log               |
+| Shortcut                                               | Description                            |
+| ------------------------------------------------------ | -------------------------------------- |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>v</kbd> <kbd>d</kbd> | Open VC Directory Mode                 |
+| <kbd>m</kbd>                                           | Mark Under Cursor                      |
+| <kbd>M</kbd>                                           | Mark All Similar States Under Cursor   |
+| <kbd>u</kbd>                                           | Unmark Under Cursor                    |
+| <kbd>U</kbd>                                           | Unmark All Similar States Under Cursor |
+| <kbd>+</kbd>                                           | Update Marked                          |
+| <kbd>l</kbd>                                           | Show Log                               |
