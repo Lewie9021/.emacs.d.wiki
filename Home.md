@@ -44,3 +44,11 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>3</kbd> | Create Window To Right |
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>←</kbd> | Previous Buffer        |
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>→</kbd> | Next Buffer            |
+
+####Sub Version Shortcuts
+| Shortcut                                               | Description            |
+| ------------------------------------------------------ | ---------------------- |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>v</kbd> <kbd>d</kbd> | Open VC Directory      |
+| <kbd>+</kbd>                                           | Update Marked          |
+| <kbd>m</kbd>                                           | Mark Under Cursor      |
+| <kbd>l</kbd>                                           | Show Log               |
