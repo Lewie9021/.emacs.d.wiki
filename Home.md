@@ -52,25 +52,6 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>←</kbd> | Previous Buffer        |
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>→</kbd> | Next Buffer            |
 
-####Undo-Tree Shortcuts
-| Shortcut                                                  | Description         |
-| --------------------------------------------------------- | ------------------- |
-| <kbd>CTRL</kbd>-<kbd>/</kbd>                              | Undo                |
-| <kbd>CTRL</kbd>-<kbd>?</kbd>                              | Redo                |
-
-####Expand Region Shortcuts
-| Shortcut                                                  | Description                            |
-| --------------------------------------------------------- | -------------------------------------- |
-| <kbd>CTRL</kbd>-<kbd>=</kbd>                              | Expand Region                          |
-| <kbd>CTRL</kbd>-<kbd>+</kbd>                              | Contract Region                        |
-
-####Multiple Cursors Shortcuts
-| Shortcut                                                  | Description                            |
-| --------------------------------------------------------- | -------------------------------------- |
-| <kbd>CTRL</kbd>-<kbd>></kbd>                              | Mark Next Match                        |
-| <kbd>CTRL</kbd>-<kbd><</kbd>                              | Mark Previous Match                    |
-| <kbd>CTRL</kbd>-<kbd>c</kbd> <kbd>CTRL</kbd>-<kbd>*</kbd> | Mark All Matches                       |
-
 ####Misc Shortcuts
 | Shortcut                                                 | Description                     |
 | -------------------------------------------------------- | ------------------------------- |
@@ -79,8 +60,6 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>CTRL</kbd>-<kbd>c</kbd> <kbd>ALT</kbd>-<kbd>b</kbd> | Open Buffer In Browser          |
 | <kbd>CTRL</kbd>-<kbd>c</kbd> <kbd>o</kbd>                | Switch to Mini-Buffer           |
 | <kbd>F12</kbd>                                           | Open Emacs init.el File         |
-
-
 
 ####Sub Version Shortcuts
 | Shortcut                                               | Description                            |
