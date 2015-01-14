@@ -35,11 +35,13 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>CTRL</kbd>-<kbd>r</kbd>             | Search Backward      |
 
 ####Region Shortcuts
-| Shortcut                                                 | Description                     |
-| -------------------------------------------------------- | ------------------------------- |
-| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>h</kbd>                | Select All                      |
-| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>TAB</kbd> <kbd>→</kbd> | Indent Region By Space          |
-| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>TAB</kbd> <kbd>←</kbd> | Dedent Region By Space          |
+| Shortcut                                                  | Description                     |
+| --------------------------------------------------------- | ------------------------------- |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>h</kbd>                 | Select All                      |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>TAB</kbd> <kbd>→</kbd>  | Indent Region By Space          |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>TAB</kbd> <kbd>←</kbd>  | Dedent Region By Space          |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>CTRL</kbd>-<kbd>;</kbd> | Comment Region                  |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>CTRL</kbd>-<kbd>:</kbd> | Uncomment Region                |
 
 ####View Management Shortcuts
 | Shortcut                                  | Description            |
