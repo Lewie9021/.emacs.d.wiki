@@ -54,6 +54,12 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>←</kbd> | Previous Buffer        |
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>→</kbd> | Next Buffer            |
 
+####Bookmark Shortcuts
+| Shortcut                                                  | Description         |
+| --------------------------------------------------------- | ------------------- |
+| <kbd>CTRL</kbd>-<kbd>x</kbd><kbd>r</kbd> <kbd>m</kbd>     | Create Bookmark     |
+| <kbd>CTRL</kbd>-<kbd>x</kbd><kbd>r</kbd> <kbd>b</kbd>     | Open Bookmark       |
+
 ####Misc Shortcuts
 | Shortcut                                                 | Description                     |
 | -------------------------------------------------------- | ------------------------------- |
