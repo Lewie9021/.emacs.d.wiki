@@ -86,3 +86,4 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>U</kbd>                                           | Unmark All Similar States Under Cursor |
 | <kbd>+</kbd>                                           | Update Marked                          |
 | <kbd>l</kbd>                                           | Show Log                               |
+| <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>v</kbd> <kbd>u</kbd> | Discard changes of marked files        |
