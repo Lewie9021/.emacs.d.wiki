@@ -15,6 +15,7 @@ Welcome to the .emacs.d wiki! Below is a list of keyboard bindings for my config
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>f</kbd>                 | Find Recent File    |
 | <kbd>CTRL</kbd>-<kbd>l</kbd>                              | Kill Whole Line     |
 | <kbd>CTRL</kbd>-<kbd>x</kbd> <kbd>g</kbd>                 | Grep Search         |
+| <kbd>ALT</kbd>-<kbd>%</kbd>                               | String Replace      |
 
 ####Navigation Shortcuts
 | Shortcut                                 | Description          |
